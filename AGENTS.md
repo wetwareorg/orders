@@ -15,7 +15,7 @@ interface:
   harness_only: [reset, replay, check, export]
 roles: [patient, patient_agent, clinician, clinician_agent]
 settings: [WARD_SIBLINGS_DIR, TEST_SEED]
-used_by: {repo: wetware-hq/ward, layer: middleware}
+used_by: {repo: wetwareorg/ward, layer: middleware}
 ---
 
 # Agent contract
