@@ -46,7 +46,7 @@ A tick needs `--evidence`: the id of a record in the registry. A cancel needs a 
 
 ## Work done for the patient
 
-orders has no field for substitute decision-makers. Every event records the actor, role and discipline of the session that made it. When a parent, guardian or carer does a job for the patient, a clinician ticks it in their own session, with a record in the registry as evidence. Never use the patient's session for someone else's work. (In [forms](https://github.com/wetware-hq/forms), answers given for the patient use the signed `on_behalf` field.)
+orders has no field for substitute decision-makers. Every event records the actor, role and discipline of the session that made it. When a parent, guardian or carer does a job for the patient, a clinician ticks it in their own session, with a record in the registry as evidence. Never use the patient's session for someone else's work. (In [forms](https://github.com/wetwareorg/forms), answers given for the patient use the signed `on_behalf` field.)
 
 ## Interface
 
@@ -69,7 +69,7 @@ The command line wraps the same calls. Done, closed and open are separate. Exit 
 Python 3.11 or later, standard library only.
 
 ```bash
-git clone https://github.com/wetware-hq/orders.git
+git clone https://github.com/wetwareorg/orders.git
 cd orders
 python3 orders.py compile examples/pharmacy_discharge_reconciliation.toml
 python3 orders.py open    examples/pharmacy_discharge_reconciliation.toml log.jsonl SYNTH-EP-1 --synthetic true --ts 1937-08-10T07:59
