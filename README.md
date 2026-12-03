@@ -1,3 +1,7 @@
+> **DEPRECATED & ARCHIVED.** This repository is deprecated as part of the wetware stack convergence onto the 7-repo **Reactor Networking Protocol** (`P == NP`, HOTL): [`catalog`](https://github.com/wetwareorg/catalog) · [`web`](https://github.com/wetwareorg/web) · [`helix`](https://github.com/wetwareorg/helix) · [`janeway`](https://github.com/wetwareorg/janeway) · [`popper`](https://github.com/wetwareorg/popper) · [`procedure`](https://github.com/wetwareorg/procedure) · [`research`](https://github.com/wetwareorg/research).
+>
+> Archived job-board prototype; open-web proposals travel over [`wetwareorg/helix`](https://github.com/wetwareorg/helix) (`msg/1`).
+
 # orders
 
 orders - a job board for clinical checklists: jobs with owners, due times and dependencies, ticked off in order with evidence, kept as an append-only log that any agent can replay and check.
